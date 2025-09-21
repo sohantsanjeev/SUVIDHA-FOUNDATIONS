@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donate - Suvidha Foundations</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="donate-styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html" style="text-decoration: none; color: inherit;">
+                    <h2>Suvidha Foundations</h2>
+                </a>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="index.html#about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="index.html#services" class="nav-link">Services</a>
+                </li>
+                <li class="nav-item">
+                    <a href="index.html#impact" class="nav-link">Impact</a>
+                </li>
+                <li class="nav-item">
+                    <a href="index.html#contact" class="nav-link">Contact</a>
+                </li>
+                <li class="nav-item">
+                    <a href="donate.html" class="nav-link donate-btn active">Donate</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="donate-hero">
+        <div class="container">
+            <div class="donate-hero-content">
+                <h1>Support Our Mission</h1>
+                <p>Your donation helps us create lasting change in communities through education, skill development, and social welfare programs.</p>
+                <div class="impact-preview">
+                    <div class="impact-stat">
+                        <h3>15,000+</h3>
+                        <p>Students Educated</p>
+                    </div>
+                    <div class="impact-stat">
+                        <h3>2,500+</h3>
+                        <p>Skills Training</p>
+                    </div>
+                    <div class="impact-stat">
+                        <h3>100+</h3>
+                        <p>Schools Supported</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Donation Form Section -->
+    <section class="donation-section">
+        <div class="container">
+            <div class="donation-container">
+                <div class="donation-form-container">
+                    <h2>Make a Donation</h2>
+                    <p>Choose an amount or enter a custom amount to support our cause.</p>
+                    
+                    <form class="donation-form" id="donationForm">
+                        <!-- Donation Amount -->
+                        <div class="form-section">
+                            <h3>Select Amount</h3>
+                            <div class="amount-options">
+                                <label class="amount-option">
+                                    <input type="radio" name="amount" value="25">
+                                    <span class="amount-card">$25</span>
+                                </label>
+                                <label class="amount-option">
+                                    <input type="radio" name="amount" value="50">
+                                    <span class="amount-card">$50</span>
+                                </label>
+                                <label class="amount-option">
+                                    <input type="radio" name="amount" value="100">
+                                    <span class="amount-card">$100</span>
+                                </label>
+                                <label class="amount-option">
+                                    <input type="radio" name="amount" value="250">
+                                    <span class="amount-card">$250</span>
+                                </label>
+                                <label class="amount-option">
+                                    <input type="radio" name="amount" value="500">
+                                    <span class="amount-card">$500</span>
+                                </label>
+                                <label class="amount-option custom-amount">
+                                    <input type="radio" name="amount" value="custom">
+                                    <span class="amount-card">Custom</span>
+                                </label>
+                            </div>
+                            <div class="custom-amount-input" id="customAmountInput" style="display: none;">
+                                <input type="number" placeholder="Enter amount" min="1" id="customAmount">
+                            </div>
+                        </div>
+
+                        <!-- Donation Type -->
+                        <div class="form-section">
+                            <h3>Donation Type</h3>
+                            <div class="donation-type-options">
+                                <label class="type-option">
+                                    <input type="radio" name="donationType" value="one-time" checked>
+                                    <span class="type-card">
+                                        <i class="fas fa-gift"></i>
+                                        <h4>One-time</h4>
+                                        <p>Single donation</p>
+                                    </span>
+                                </label>
+                                <label class="type-option">
+                                    <input type="radio" name="donationType" value="monthly">
+                                    <span class="type-card">
+                                        <i class="fas fa-calendar-alt"></i>
+                                        <h4>Monthly</h4>
+                                        <p>Recurring monthly</p>
+                                    </span>
+                                </label>
+                                <label class="type-option">
+                                    <input type="radio" name="donationType" value="yearly">
+                                    <span class="type-card">
+                                        <i class="fas fa-calendar-check"></i>
+                                        <h4>Yearly</h4>
+                                        <p>Annual donation</p>
+                                    </span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Donor Information -->
+                        <div class="form-section">
+                            <h3>Your Information</h3>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="firstName">First Name *</label>
+                                    <input type="text" id="firstName" name="firstName" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="lastName">Last Name *</label>
+                                    <input type="text" id="lastName" name="lastName" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" name="phone">
+                            </div>
+                        </div>
+
+                        <!-- Payment Information -->
+                        <div class="form-section">
+                            <h3>Payment Information</h3>
+                            <div class="payment-methods">
+                                <label class="payment-method">
+                                    <input type="radio" name="paymentMethod" value="card" checked>
+                                    <span class="payment-card">
+                                        <i class="fas fa-credit-card"></i>
+                                        <span>Credit/Debit Card</span>
+                                    </span>
+                                </label>
+                                <label class="payment-method">
+                                    <input type="radio" name="paymentMethod" value="paypal">
+                                    <span class="payment-card">
+                                        <i class="fab fa-paypal"></i>
+                                        <span>PayPal</span>
+                                    </span>
+                                </label>
+                                <label class="payment-method">
+                                    <input type="radio" name="paymentMethod" value="bank">
+                                    <span class="payment-card">
+                                        <i class="fas fa-university"></i>
+                                        <span>Bank Transfer</span>
+                                    </span>
+                                </label>
+                            </div>
+                            
+                            <div class="card-details" id="cardDetails">
+                                <div class="form-group">
+                                    <label for="cardNumber">Card Number *</label>
+                                    <input type="text" id="cardNumber" name="cardNumber" placeholder="1234 5678 9012 3456" maxlength="19">
+                                </div>
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="expiryDate">Expiry Date *</label>
+                                        <input type="text" id="expiryDate" name="expiryDate" placeholder="MM/YY" maxlength="5">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="cvv">CVV *</label>
+                                        <input type="text" id="cvv" name="cvv" placeholder="123" maxlength="4">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Additional Information -->
+                        <div class="form-section">
+                            <h3>Additional Information</h3>
+                            <div class="form-group">
+                                <label for="message">Message (Optional)</label>
+                                <textarea id="message" name="message" placeholder="Leave a message with your donation..." rows="3"></textarea>
+                            </div>
+                            <div class="form-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="anonymous" value="true">
+                                    <span class="checkmark"></span>
+                                    Make this donation anonymous
+                                </label>
+                            </div>
+                            <div class="form-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="newsletter" value="true">
+                                    <span class="checkmark"></span>
+                                    Subscribe to our newsletter for updates
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Submit Button -->
+                        <div class="form-section">
+                            <button type="submit" class="donate-submit-btn">
+                                <i class="fas fa-heart"></i>
+                                <span>Complete Donation</span>
+                            </button>
+                            <p class="security-note">
+                                <i class="fas fa-shield-alt"></i>
+                                Your payment information is secure and encrypted
+                            </p>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Donation Summary -->
+                <div class="donation-summary">
+                    <h3>Donation Summary</h3>
+                    <div class="summary-content">
+                        <div class="summary-item">
+                            <span>Amount:</span>
+                            <span id="summaryAmount">$0</span>
+                        </div>
+                        <div class="summary-item">
+                            <span>Type:</span>
+                            <span id="summaryType">One-time</span>
+                        </div>
+                        <div class="summary-item">
+                            <span>Processing Fee:</span>
+                            <span id="summaryFee">$0</span>
+                        </div>
+                        <div class="summary-item total">
+                            <span>Total:</span>
+                            <span id="summaryTotal">$0</span>
+                        </div>
+                    </div>
+                    
+                    <div class="impact-preview-summary">
+                        <h4>Your Impact</h4>
+                        <div class="impact-items">
+                            <div class="impact-item">
+                                <i class="fas fa-book"></i>
+                                <span>Educational materials for students</span>
+                            </div>
+                            <div class="impact-item">
+                                <i class="fas fa-utensils"></i>
+                                <span>Meals for children in need</span>
+                            </div>
+                            <div class="impact-item">
+                                <i class="fas fa-home"></i>
+                                <span>Infrastructure development</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="trust-indicators">
+                        <h4>Why Trust Us?</h4>
+                        <div class="trust-item">
+                            <i class="fas fa-certificate"></i>
+                            <span>501(c)(3) Non-profit Organization</span>
+                        </div>
+                        <div class="trust-item">
+                            <i class="fas fa-chart-line"></i>
+                            <span>Transparent Financial Reporting</span>
+                        </div>
+                        <div class="trust-item">
+                            <i class="fas fa-award"></i>
+                            <span>Recognized by Government</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact Stories Section -->
+    <section class="impact-stories">
+        <div class="container">
+            <h2>Stories of Impact</h2>
+            <p>See how your donations are making a real difference</p>
+            <div class="stories-grid">
+                <div class="story-card">
+                    <div class="story-image">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Education Success</h3>
+                    <p>"Thanks to Suvidha Foundations, I was able to complete my education and now work as a teacher, helping other children in my community."</p>
+                    <div class="story-author">
+                        <strong>Priya Sharma</strong>
+                        <span>Former Student, Now Teacher</span>
+                    </div>
+                </div>
+                <div class="story-card">
+                    <div class="story-image">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3>Skill Development</h3>
+                    <p>"The skill development program helped me learn computer skills and start my own small business. I'm now financially independent."</p>
+                    <div class="story-author">
+                        <strong>Rajesh Kumar</strong>
+                        <span>Small Business Owner</span>
+                    </div>
+                </div>
+                <div class="story-card">
+                    <div class="story-image">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Community Health</h3>
+                    <p>"The health camp organized by Suvidha Foundations saved my daughter's life. We're forever grateful for their support."</p>
+                    <div class="story-author">
+                        <strong>Sunita Devi</strong>
+                        <span>Community Member</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Suvidha Foundations</h3>
+                    <p>Empowering communities through education and development.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html#about">About Us</a></li>
+                        <li><a href="index.html#services">Services</a></li>
+                        <li><a href="index.html#impact">Impact</a></li>
+                        <li><a href="index.html#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Programs</h4>
+                    <ul>
+                        <li><a href="#">Education</a></li>
+                        <li><a href="#">Skill Development</a></li>
+                        <li><a href="#">Community Support</a></li>
+                        <li><a href="#">Sustainability</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+                    <p><i class="fas fa-envelope"></i> info@suvidhafoundations.org</p>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Foundation Street</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Suvidha Foundations. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="donate-script.js"></script>
+</body>
+</html>
